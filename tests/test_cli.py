@@ -1,3 +1,4 @@
+import re
 from importlib.metadata import entry_points
 
 import typer
@@ -6,6 +7,10 @@ from typer.testing import CliRunner
 from fakeua.__main__ import app
 
 runner = CliRunner()
+
+# Typer colors its help when GITHUB_ACTIONS, FORCE_COLOR or PY_COLORS is set,
+# and the color codes split "--random" into "-" and "-random".
+ANSI_ESCAPE = re.compile(r"\x1b\[[0-?]*[ -/]*[@-~]")
 
 
 def test_console_script_is_the_typer_app():
@@ -18,7 +23,7 @@ def test_console_script_is_the_typer_app():
 def test_short_help_option():
     result = runner.invoke(app, ["-h"])
     assert result.exit_code == 0
-    assert "--random" in result.output
+    assert "--random" in ANSI_ESCAPE.sub("", result.output)
 
 
 def test_update_then_random(tmp_path):
