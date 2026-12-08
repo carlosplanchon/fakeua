@@ -1,5 +1,14 @@
 # fakeua
+
+![fakeua banner](https://raw.githubusercontent.com/carlosplanchon/fakeua/master/assets/banner.jpg)
+
 *Python module made as a wrapper of fake-useragent.*
+
+[![CI](https://github.com/carlosplanchon/fakeua/actions/workflows/ci.yml/badge.svg)](https://github.com/carlosplanchon/fakeua/actions/workflows/ci.yml)
+[![PyPI version](https://img.shields.io/pypi/v/fakeua.svg)](https://pypi.org/project/fakeua/)
+[![Python versions](https://img.shields.io/pypi/pyversions/fakeua.svg)](https://pypi.org/project/fakeua/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/carlosplanchon/fakeua)
 
 > **Note:** fake-useragent is archived. Its last release, 2.2.0 (April 2025),
 > bundles a User-Agent dataset that will not be updated again: its newest
