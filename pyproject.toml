@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fakeua"
-version = "0.2.0"
+version = "0.2.1"
 description = "Python module made as a wrapper of fake-useragent."
 readme = "README.md"
 
@@ -19,23 +19,33 @@ classifiers = [
     "Intended Audience :: Developers",
     "Topic :: Software Development :: Build Tools",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
-    "Programming Language :: Python :: 3.14"
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15"
 ]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
-    "fake-useragent",
-    "typer",
+    "fake-useragent>=2.2,<3",
+]
+
+[project.optional-dependencies]
+cli = [
+    "typer>=0.16",
 ]
 
 [project.urls]
 Repository = "https://github.com/carlosplanchon/fakeua"
 
 [project.scripts]
-fakeua = "fakeua.__main__:main"
+fakeua = "fakeua.__main__:app"
+
+[dependency-groups]
+dev = ["pytest>=8", "typer>=0.16"]
 
 [tool.setuptools]
 packages = ["fakeua"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
