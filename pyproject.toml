@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fakeua"
-version = "0.2.1"
+version = "0.2.2"
 description = "Python module made as a wrapper of fake-useragent."
 readme = "README.md"
 
@@ -17,7 +17,8 @@ authors = [
 keywords = ["fake", "useragent", "networking", "web"]
 classifiers = [
     "Intended Audience :: Developers",
-    "Topic :: Software Development :: Build Tools",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
@@ -36,7 +37,9 @@ cli = [
 ]
 
 [project.urls]
+Homepage = "https://github.com/carlosplanchon/fakeua"
 Repository = "https://github.com/carlosplanchon/fakeua"
+Issues = "https://github.com/carlosplanchon/fakeua/issues"
 
 [project.scripts]
 fakeua = "fakeua.__main__:app"
