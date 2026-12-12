@@ -8,7 +8,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/fakeua.svg)](https://pypi.org/project/fakeua/)
 [![Python versions](https://img.shields.io/pypi/pyversions/fakeua.svg)](https://pypi.org/project/fakeua/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/carlosplanchon/fakeua)
+[![DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-0394de.svg?labelColor=1e1b1b)](https://deepwiki.com/carlosplanchon/fakeua)
 
 > **Note:** fake-useragent is archived. Its last release, 2.2.0 (April 2025),
 > bundles a User-Agent dataset that will not be updated again: its newest
