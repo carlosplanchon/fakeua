@@ -45,7 +45,7 @@ Issues = "https://github.com/carlosplanchon/fakeua/issues"
 fakeua = "fakeua.__main__:app"
 
 [dependency-groups]
-dev = ["pytest>=8", "typer>=0.16"]
+dev = ["pytest>=9.0.3", "typer>=0.16"]
 
 [tool.setuptools]
 packages = ["fakeua"]
